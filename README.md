@@ -1,0 +1,10 @@
+# Hackathon 2025
+- [Leon Bohnwagner](https://github.com/IchBinLeoon)
+- [Max Gerbeth](https://github.com/xamtodd)
+- [Jonas Göbel](https://github.com/JonasGoebel)
+- [Rustam Khavaiashkhov](https://github.com/rustam-k0)
+- [Leon Lux](https://github.com/Lachstec)
+- [David Maul](https://github.com/demondave)
+- [Ruben Otto](https://github.com/bytedream)
+- [Nils Schiffhauer](https://github.com/Chaosking551)
+- [Philipp Völler](https://github.com/PhilVoel)
